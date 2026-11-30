@@ -1,0 +1,10 @@
+{
+  "_comment": "Edit once per agency. Used by scripts/build_docx.js when the spec has no 'brand' block and no agency brand skill is installed. Fonts must be installed where Word opens the file, otherwise Word substitutes.",
+  "agency": "Your Agency",
+  "headingFont": "Arial",
+  "bodyFont": "Arial",
+  "action": "F4F857",
+  "logo": "",
+  "logoWidth": 120,
+  "logoHeight": 21
+}
